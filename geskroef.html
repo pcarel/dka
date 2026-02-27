@@ -1,0 +1,744 @@
+<!doctype html>
+<html lang="af">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Geskroef — Bepalings &amp; Voorwaardes</title>
+  <meta name="description" content="Geskroef (Afrikaans Wiskunde App) — Bepalings en Voorwaardes / Terms & Conditions." />
+
+  <!--
+    ✅ CUSTOMISE THESE (Ctrl+F: TODO)
+    TODO: Replace [Die Klein Afrikaner]
+    TODO: Replace [pcarel.vn@gmail.com]
+    TODO: Replace [https://pcarel.github.io/Mining-the-Mind]
+    TODO: Set Effective Date
+    TODO: Decide if you have subscriptions / accounts and edit sections accordingly.
+  -->
+
+  <style>
+    :root{
+      --bg1:#f7fbff;
+      --bg2:#fff7fb;
+      --ink:#0f172a;
+      --muted:#475569;
+      --card: rgba(255,255,255,.82);
+      --line:#e2e8f0;
+      --shadow: 0 18px 55px rgba(15,23,42,.12);
+      --r:22px;
+
+      --accent:#ef4444; /* "Geskroef" vibe – bold red */
+      --accent2:#7c3aed;
+      --ok:#22c55e;
+      --warn:#f59e0b;
+
+      --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:var(--font);
+      color:var(--ink);
+      background:
+        radial-gradient(900px 520px at 18% 10%, rgba(239,68,68,.14), transparent 60%),
+        radial-gradient(900px 520px at 90% 10%, rgba(124,58,237,.12), transparent 60%),
+        linear-gradient(180deg, var(--bg1), var(--bg2));
+      min-height:100vh;
+    }
+
+    a{color:inherit}
+    .wrap{max-width:980px;margin:0 auto;padding:28px 18px 60px}
+    .topbar{
+      position:sticky; top:0; z-index:5;
+      backdrop-filter: blur(10px);
+      background: rgba(247,251,255,.72);
+      border-bottom:1px solid var(--line);
+    }
+    .topbar .inner{
+      max-width:980px;margin:0 auto;padding:12px 18px;
+      display:flex;gap:12px;align-items:center;justify-content:space-between;
+    }
+    .brand{
+      display:flex;align-items:center;gap:12px;min-width:0;
+    }
+    .logo{
+      width:38px;height:38px;border-radius:14px;
+      display:grid;place-items:center;
+      background: linear-gradient(135deg, rgba(239,68,68,.95), rgba(124,58,237,.9));
+      box-shadow: 0 10px 24px rgba(15,23,42,.18);
+      color:white;font-weight:900;
+      letter-spacing:.5px;
+      flex:0 0 auto;
+    }
+    .brand h1{
+      font-size:15px;margin:0;line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+    }
+    .brand p{
+      margin:2px 0 0;font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+    }
+
+    .controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+    .chip{
+      display:inline-flex;align-items:center;gap:8px;
+      padding:8px 10px;border-radius:999px;
+      background:rgba(255,255,255,.85);
+      border:1px solid var(--line);
+      box-shadow: 0 10px 26px rgba(15,23,42,.06);
+      font-size:12px;
+    }
+    .btn{
+      cursor:pointer;
+      border:1px solid var(--line);
+      background:white;
+      padding:8px 10px;border-radius:12px;
+      font-weight:700;font-size:12px;
+      box-shadow: 0 10px 26px rgba(15,23,42,.06);
+      transition: transform .08s ease, box-shadow .12s ease;
+    }
+    .btn:active{transform: translateY(1px)}
+    .btn.primary{
+      border-color: transparent;
+      color:white;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+    }
+
+    .hero{
+      margin-top:18px;
+      background: var(--card);
+      border:1px solid var(--line);
+      border-radius: var(--r);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+    }
+    .hero .pad{padding:20px}
+    .title{
+      display:flex;gap:12px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;
+    }
+    .title h2{margin:0;font-size:22px;letter-spacing:-.3px}
+    .title .meta{
+      margin:0;color:var(--muted);font-size:13px;
+    }
+    .meta code{font-family:var(--mono);font-size:12px}
+    .notice{
+      margin-top:14px;
+      border:1px dashed rgba(239,68,68,.35);
+      background: rgba(239,68,68,.06);
+      border-radius: 16px;
+      padding:12px 12px;
+      color:var(--ink);
+      font-size:13px;
+      line-height:1.5;
+    }
+
+    .grid{
+      margin-top:16px;
+      display:grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap:14px;
+    }
+    @media (max-width: 900px){
+      .grid{grid-template-columns:1fr}
+    }
+
+    .card{
+      background: var(--card);
+      border:1px solid var(--line);
+      border-radius: var(--r);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+    }
+    .card .pad{padding:18px}
+    .card h3{
+      margin:0 0 10px;
+      font-size:15px;
+    }
+    .toc a{
+      display:flex;align-items:center;justify-content:space-between;
+      text-decoration:none;
+      padding:10px 12px;
+      border-radius: 14px;
+      border:1px solid rgba(226,232,240,.9);
+      background: rgba(255,255,255,.7);
+      margin:8px 0;
+      font-size:13px;
+    }
+    .toc a:hover{border-color: rgba(239,68,68,.35)}
+    .toc small{color:var(--muted)}
+
+    .content{
+      margin-top:14px;
+      line-height:1.65;
+      font-size:14px;
+      color:var(--ink);
+    }
+    .content p{margin:10px 0}
+    .content ul{margin:8px 0 12px 20px}
+    .content li{margin:6px 0}
+    .content .muted{color:var(--muted)}
+    .hr{height:1px;background:var(--line);margin:14px 0}
+
+    details{
+      border:1px solid rgba(226,232,240,.95);
+      background: rgba(255,255,255,.7);
+      border-radius: 16px;
+      padding:10px 12px;
+      margin:10px 0;
+    }
+    summary{
+      cursor:pointer;
+      font-weight:900;
+      list-style:none;
+    }
+    summary::-webkit-details-marker{display:none}
+    details[open]{border-color: rgba(124,58,237,.25)}
+    .pill{
+      display:inline-flex;align-items:center;gap:8px;
+      padding:6px 10px;border-radius:999px;
+      font-size:12px;font-weight:800;
+      border:1px solid rgba(226,232,240,.9);
+      background: rgba(255,255,255,.8);
+    }
+    .pill.ok{border-color: rgba(34,197,94,.35); background: rgba(34,197,94,.08)}
+    .pill.warn{border-color: rgba(245,158,11,.35); background: rgba(245,158,11,.10)}
+
+    footer{
+      margin-top:16px;
+      color:var(--muted);
+      font-size:12px;
+      text-align:center;
+    }
+
+    /* Print-friendly */
+    @media print{
+      .topbar, .controls, .btn{display:none !important}
+      body{background:white}
+      .card, .hero{box-shadow:none}
+      a{text-decoration:none}
+    }
+
+    /* Language toggle */
+    [data-lang]{display:none}
+    body.lang-af [data-lang="af"]{display:block}
+    body.lang-en [data-lang="en"]{display:block}
+  </style>
+</head>
+
+<body class="lang-af">
+  <div class="topbar">
+    <div class="inner">
+      <div class="brand">
+        <div class="logo">G</div>
+        <div style="min-width:0">
+          <h1>Geskroef</h1>
+          <p>Bepalings &amp; Voorwaardes / Terms</p>
+        </div>
+      </div>
+
+      <div class="controls">
+        <span class="chip" title="Switch language / Skakel taal">
+          <strong>🌍</strong>
+          <button class="btn" type="button" onclick="setLang('af')">AF</button>
+          <button class="btn" type="button" onclick="setLang('en')">EN</button>
+        </span>
+        <button class="btn" type="button" onclick="window.print()">🖨️ Print / PDF</button>
+        <button class="btn primary" type="button" onclick="scrollToId('contact')">📩 Contact</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <section class="hero">
+      <div class="pad">
+        <div class="title">
+          <div>
+            <h2 data-lang="af">Bepalings &amp; Voorwaardes</h2>
+            <h2 data-lang="en">Terms &amp; Conditions</h2>
+
+            <p class="meta">
+              <span data-lang="af"><strong>App:</strong> Geskroef (Afrikaans Wiskunde)</span>
+              <span data-lang="en"><strong>App:</strong> Geskroef (Afrikaans Maths)</span>
+              <br/>
+              <span data-lang="af"><strong>Geldig vanaf:</strong> <code id="effectiveDate">2026-02-27</code></span>
+              <span data-lang="en"><strong>Effective date:</strong> <code>2026-02-27</code></span>
+              <br/>
+              <span class="muted" data-lang="af">Laas opgedateer: <code id="lastUpdated">2026-02-27</code></span>
+              <span class="muted" data-lang="en">Last updated: <code>2026-02-27</code></span>
+            </p>
+          </div>
+
+          <div style="display:flex;gap:10px;align-items:flex-start;flex-wrap:wrap">
+            <span class="pill ok" data-lang="af">📚 Onderwys • Nie regsadvies</span>
+            <span class="pill ok" data-lang="en">📚 Education • Not legal advice</span>
+            <span class="pill warn" data-lang="af">👶 Kinders: ouer/voog toesig</span>
+            <span class="pill warn" data-lang="en">👶 Kids: parent/guardian oversight</span>
+          </div>
+        </div>
+
+        <div class="notice" data-lang="af">
+          <strong>Belangrik:</strong> Hierdie Bepalings &amp; Voorwaardes (“B&amp;V”) is ’n algemene sjabloon vir ’n
+          opvoedkundige wiskunde-app. Pas dit aan vir jou werklike funksies (bv. rekeninge, intekeninge,
+          in-app aankope) en oorweeg professionele regsadvies vir finale publikasie.
+        </div>
+
+        <div class="notice" data-lang="en">
+          <strong>Important:</strong> This Terms &amp; Conditions (“T&amp;C”) page is a general template for an educational
+          maths app. Please customise it for your real features (accounts, subscriptions, IAP) and consider
+          professional legal advice before publishing.
+        </div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <aside class="card">
+        <div class="pad">
+          <h3 data-lang="af">Inhoud (tik om te spring)</h3>
+          <h3 data-lang="en">Contents (tap to jump)</h3>
+
+          <nav class="toc">
+            <a href="#accept" onclick="return jump(event,'accept')">
+              <span data-lang="af">1) Aanvaarding</span><span data-lang="en">1) Acceptance</span>
+              <small>→</small>
+            </a>
+            <a href="#license" onclick="return jump(event,'license')">
+              <span data-lang="af">2) Lisensie &amp; Gebruik</span><span data-lang="en">2) Licence &amp; Use</span>
+              <small>→</small>
+            </a>
+            <a href="#kids" onclick="return jump(event,'kids')">
+              <span data-lang="af">3) Kinders &amp; Ouer Toestemming</span><span data-lang="en">3) Children &amp; Consent</span>
+              <small>→</small>
+            </a>
+            <a href="#iap" onclick="return jump(event,'iap')">
+              <span data-lang="af">4) In-App Aankope / Intekeninge</span><span data-lang="en">4) IAP / Subscriptions</span>
+              <small>→</small>
+            </a>
+            <a href="#content" onclick="return jump(event,'content')">
+              <span data-lang="af">5) Opvoedkundige Inhoud</span><span data-lang="en">5) Educational Content</span>
+              <small>→</small>
+            </a>
+            <a href="#ip" onclick="return jump(event,'ip')">
+              <span data-lang="af">6) Intellektuele Eiendom</span><span data-lang="en">6) Intellectual Property</span>
+              <small>→</small>
+            </a>
+            <a href="#privacy" onclick="return jump(event,'privacy')">
+              <span data-lang="af">7) Privaatheid</span><span data-lang="en">7) Privacy</span>
+              <small>→</small>
+            </a>
+            <a href="#disclaimer" onclick="return jump(event,'disclaimer')">
+              <span data-lang="af">8) Vrywaring &amp; Aanspreeklikheid</span><span data-lang="en">8) Disclaimers &amp; Liability</span>
+              <small>→</small>
+            </a>
+            <a href="#law" onclick="return jump(event,'law')">
+              <span data-lang="af">9) Regsgebied</span><span data-lang="en">9) Governing Law</span>
+              <small>→</small>
+            </a>
+            <a href="#changes" onclick="return jump(event,'changes')">
+              <span data-lang="af">10) Veranderinge</span><span data-lang="en">10) Changes</span>
+              <small>→</small>
+            </a>
+            <a href="#contact" onclick="return jump(event,'contact')">
+              <span data-lang="af">11) Kontak</span><span data-lang="en">11) Contact</span>
+              <small>→</small>
+            </a>
+          </nav>
+
+          <div class="hr"></div>
+
+          <p class="muted" data-lang="af">
+            <strong>Apple nota:</strong> In die App Store benodig jy gewoonlik ook ’n <em>Privaatheidsbeleid URL</em>
+            en <em>Ondersteuning URL</em>. Hierdie blad is net B&amp;V.
+          </p>
+          <p class="muted" data-lang="en">
+            <strong>Apple note:</strong> The App Store usually also requires a <em>Privacy Policy URL</em> and a
+            <em>Support URL</em>. This page is T&amp;C only.
+          </p>
+        </div>
+      </aside>
+
+      <main class="card">
+        <div class="pad content">
+          <!-- 1) Acceptance -->
+          <section id="accept">
+            <details open>
+              <summary data-lang="af">1) Aanvaarding van hierdie Bepalings</summary>
+              <summary data-lang="en">1) Acceptance of these Terms</summary>
+
+              <div data-lang="af">
+                <p>
+                  Deur die Geskroef-toep (“die App”) af te laai, te installeer of te gebruik, stem jy in tot hierdie
+                  Bepalings &amp; Voorwaardes (“B&amp;V”). As jy nie saamstem nie, moenie die App gebruik nie.
+                </p>
+                <p class="muted">
+                  Hierdie B&amp;V is tussen jou en <strong>[YOUR LEGAL NAME / COMPANY]</strong> (“ons”, “ons s’n”).
+                </p>
+              </div>
+
+              <div data-lang="en">
+                <p>
+                  By downloading, installing, or using the Geskroef app (“the App”), you agree to these Terms &amp; Conditions (“T&amp;C”).
+                  If you do not agree, do not use the App.
+                </p>
+                <p class="muted">
+                  These terms are between you and <strong>[YOUR LEGAL NAME / COMPANY]</strong> (“we”, “us”, “our”).
+                </p>
+              </div>
+            </details>
+          </section>
+
+          <!-- 2) Licence -->
+          <section id="license">
+            <details>
+              <summary data-lang="af">2) Lisensie &amp; Aanvaarbare Gebruik</summary>
+              <summary data-lang="en">2) Licence &amp; Acceptable Use</summary>
+
+              <div data-lang="af">
+                <p>
+                  Ons verleen aan jou ’n beperkte, nie-eksklusiewe, nie-oordraagbare, herroepbare lisensie om die App
+                  vir persoonlike, opvoedkundige gebruik te gebruik op toestelle wat jy beheer.
+                </p>
+                <p><strong>Jy mag nie:</strong></p>
+                <ul>
+                  <li>die App dekompileer, reverse-engineer, of probeer om bronkode te onttrek nie;</li>
+                  <li>die App herverkoop, verhuur, sublicensieer of kommersieel uitbuit sonder skriftelike toestemming nie;</li>
+                  <li>die App gebruik om onwettige, skadelike of misleidende aktiwiteite te doen nie.</li>
+                </ul>
+                <p class="muted">
+                  Indien Apple se <em>Licensed Application End User License Agreement</em> (“LAEULA”) van toepassing is,
+                  geld dit saam met hierdie B&amp;V. Waar daar ’n konflik is, geld die strengste bepaling wat wettiglik afdwingbaar is.
+                </p>
+              </div>
+
+              <div data-lang="en">
+                <p>
+                  We grant you a limited, non-exclusive, non-transferable, revocable licence to use the App for personal,
+                  educational purposes on devices you control.
+                </p>
+                <p><strong>You may not:</strong></p>
+                <ul>
+                  <li>decompile, reverse-engineer, or attempt to extract source code;</li>
+                  <li>resell, rent, sublicense, or commercially exploit the App without written permission;</li>
+                  <li>use the App for unlawful, harmful, or deceptive activities.</li>
+                </ul>
+                <p class="muted">
+                  If Apple’s Licensed Application End User License Agreement (“LAEULA”) applies, it operates alongside these terms.
+                  Where there is a conflict, the stricter enforceable provision applies.
+                </p>
+              </div>
+            </details>
+          </section>
+
+          <!-- 3) Children -->
+          <section id="kids">
+            <details>
+              <summary data-lang="af">3) Kinders &amp; Ouer/Voog Toestemming</summary>
+              <summary data-lang="en">3) Children &amp; Parent/Guardian Consent</summary>
+
+              <div data-lang="af">
+                <p>
+                  Geskroef is ’n opvoedkundige hulpmiddel. As jy ’n minderjarige is, moet ’n ouer/voog hierdie B&amp;V
+                  lees en jou gebruik toesig hou.
+                </p>
+                <p class="muted">
+                  <strong>TODO:</strong> As jou app data van kinders insamel, maak seker jou privaatheidsbeleid en instellings
+                  voldoen aan toepaslike wetgewing (bv. POPIA, en internasionale reëls as jy wêreldwyd publiseer).
+                </p>
+              </div>
+
+              <div data-lang="en">
+                <p>
+                  Geskroef is an educational tool. If you are a minor, a parent/guardian should read these terms and supervise your use.
+                </p>
+                <p class="muted">
+                  <strong>TODO:</strong> If your app collects children’s data, ensure your privacy policy and settings comply with applicable laws
+                  (e.g., POPIA, and international rules if you publish globally).
+                </p>
+              </div>
+            </details>
+          </section>
+
+          <!-- 4) IAP / Subscriptions -->
+          <section id="iap">
+            <details>
+              <summary data-lang="af">4) In-App Aankope / Intekeninge (indien van toepassing)</summary>
+              <summary data-lang="en">4) In-App Purchases / Subscriptions (if applicable)</summary>
+
+              <div data-lang="af">
+                <p>
+                  Indien die App betaalde funksies, in-app aankope of intekeninge bied, word betalings deur Apple se
+                  In-App Purchase stelsel hanteer. Pryse kan verander en belasting kan geld.
+                </p>
+                <ul>
+                  <li>Intekeninge hernu outomaties tensy jy dit kanselleer via jou Apple ID-instellings.</li>
+                  <li>Terugbetalings word volgens Apple se beleid hanteer (nie direk deur ons nie).</li>
+                </ul>
+                <p class="muted"><strong>TODO:</strong> Verwyder hierdie afdeling as jou app geen betaalde funksies het nie.</p>
+              </div>
+
+              <div data-lang="en">
+                <p>
+                  If the App offers paid features, in-app purchases or subscriptions, payments are handled via Apple’s In-App Purchase system.
+                  Prices may change and taxes may apply.
+                </p>
+                <ul>
+                  <li>Subscriptions auto-renew unless cancelled via your Apple ID settings.</li>
+                  <li>Refunds are handled according to Apple’s policies (not directly by us).</li>
+                </ul>
+                <p class="muted"><strong>TODO:</strong> Remove this section if your app has no paid features.</p>
+              </div>
+            </details>
+          </section>
+
+          <!-- 5) Educational content -->
+          <section id="content">
+            <details open>
+              <summary data-lang="af">5) Opvoedkundige Inhoud &amp; Geen Waarborge</summary>
+              <summary data-lang="en">5) Educational Content &amp; No Guarantees</summary>
+
+              <div data-lang="af">
+                <p>
+                  Die App is bedoel om wiskunde-oefening, begrip en selfvertroue te ondersteun. Ons probeer die inhoud
+                  akkuraat hou, maar wiskunde-oplossings, verduidelikings en voorbeelde kan foute bevat.
+                </p>
+                <p>
+                  Jy bly verantwoordelik om jou antwoorde te verifieer, en om die App as ’n hulpmiddel te gebruik—nie as
+                  ’n plaasvervanger vir onderrig, handboeke of professionele advies nie.
+                </p>
+              </div>
+
+              <div data-lang="en">
+                <p>
+                  The App is designed to support maths practice, understanding, and confidence. We aim for accuracy,
+                  but solutions, explanations, or examples may contain errors.
+                </p>
+                <p>
+                  You remain responsible for verifying answers and using the App as a tool—not a replacement for teaching,
+                  textbooks, or professional advice.
+                </p>
+              </div>
+            </details>
+          </section>
+
+          <!-- 6) IP -->
+          <section id="ip">
+            <details>
+              <summary data-lang="af">6) Intellektuele Eiendom</summary>
+              <summary data-lang="en">6) Intellectual Property</summary>
+
+              <div data-lang="af">
+                <p>
+                  Alle regte, titel en belang in die App (insluitend inhoud, ontwerp, handelsmerke, logo’s, kode en
+                  illustrasies) behoort aan <strong>[YOUR LEGAL NAME / COMPANY]</strong> of sy lisensiehouers.
+                </p>
+                <p>
+                  Jy mag nie inhoud kopieer, herpubliseer of versprei vir kommersiële gebruik sonder toestemming nie.
+                </p>
+              </div>
+
+              <div data-lang="en">
+                <p>
+                  All rights, title, and interest in the App (including content, design, trademarks, logos, code, and illustrations)
+                  belong to <strong>[YOUR LEGAL NAME / COMPANY]</strong> or its licensors.
+                </p>
+                <p>
+                  You may not copy, republish, or distribute content for commercial use without permission.
+                </p>
+              </div>
+            </details>
+          </section>
+
+          <!-- 7) Privacy -->
+          <section id="privacy">
+            <details>
+              <summary data-lang="af">7) Privaatheid</summary>
+              <summary data-lang="en">7) Privacy</summary>
+
+              <div data-lang="af">
+                <p>
+                  Jou privaatheid is belangrik. Die App se data-praktyke (bv. analities, toestel-inligting, of rekeningdata)
+                  behoort in ’n aparte <strong>Privaatheidsbeleid</strong> beskryf te word.
+                </p>
+                <p class="muted">
+                  <strong>TODO:</strong> Voeg jou privaatheidsbeleid skakel hier in: <code>[PRIVACY POLICY URL]</code>
+                </p>
+              </div>
+
+              <div data-lang="en">
+                <p>
+                  Your privacy matters. The App’s data practices (e.g., analytics, device info, or account data) should be described
+                  in a separate <strong>Privacy Policy</strong>.
+                </p>
+                <p class="muted">
+                  <strong>TODO:</strong> Add your privacy policy link here: <code>[PRIVACY POLICY URL]</code>
+                </p>
+              </div>
+            </details>
+          </section>
+
+          <!-- 8) Disclaimers & liability -->
+          <section id="disclaimer">
+            <details>
+              <summary data-lang="af">8) Vrywaring van Waarborge &amp; Beperking van Aanspreeklikheid</summary>
+              <summary data-lang="en">8) Disclaimer of Warranties &amp; Limitation of Liability</summary>
+
+              <div data-lang="af">
+                <p>
+                  Die App word verskaf “soos dit is” en “soos beskikbaar”. Ons gee geen waarborg dat die App foutloos,
+                  ononderbroke, of altyd beskikbaar sal wees nie.
+                </p>
+                <p>
+                  Tot die maksimum mate toegelaat deur die wet, is ons nie aanspreeklik vir enige indirekte, toevallige,
+                  spesiale, gevolglike of strafskade wat voortspruit uit jou gebruik van die App nie.
+                </p>
+                <p class="muted">
+                  Sommige jurisdiksies laat nie sekere uitsluitings toe nie—dan geld hierdie beperkings slegs tot die mate wat wettig is.
+                </p>
+              </div>
+
+              <div data-lang="en">
+                <p>
+                  The App is provided “as is” and “as available”. We do not guarantee that the App will be error-free,
+                  uninterrupted, or always available.
+                </p>
+                <p>
+                  To the maximum extent permitted by law, we are not liable for any indirect, incidental, special, consequential,
+                  or punitive damages arising from your use of the App.
+                </p>
+                <p class="muted">
+                  Some jurisdictions do not allow certain exclusions—these limits apply only to the extent lawful.
+                </p>
+              </div>
+            </details>
+          </section>
+
+          <!-- 9) Governing law -->
+          <section id="law">
+            <details>
+              <summary data-lang="af">9) Toepaslike Reg &amp; Geskilbeslegting</summary>
+              <summary data-lang="en">9) Governing Law &amp; Disputes</summary>
+
+              <div data-lang="af">
+                <p>
+                  Hierdie B&amp;V word beheer deur die wette van <strong>Suid-Afrika</strong> (tensy jou land se dwingende verbruikerswetgewing anders bepaal).
+                </p>
+                <p>
+                  Enige geskille sal, waar toepaslik, in die bevoegde howe van Suid-Afrika aangehoor word.
+                </p>
+              </div>
+
+              <div data-lang="en">
+                <p>
+                  These terms are governed by the laws of <strong>South Africa</strong> (unless mandatory consumer laws in your country require otherwise).
+                </p>
+                <p>
+                  Any disputes will, where applicable, be heard in competent courts in South Africa.
+                </p>
+              </div>
+            </details>
+          </section>
+
+          <!-- 10) Changes -->
+          <section id="changes">
+            <details>
+              <summary data-lang="af">10) Veranderinge aan hierdie Bepalings</summary>
+              <summary data-lang="en">10) Changes to these Terms</summary>
+
+              <div data-lang="af">
+                <p>
+                  Ons kan hierdie B&amp;V van tyd tot tyd opdateer. As ons wesenlike veranderinge maak, sal ons die datum bo-aan
+                  bywerk en (waar prakties) jou in die App in kennis stel.
+                </p>
+                <p>Jou voortgesette gebruik na veranderinge beteken jy aanvaar die opgedateerde B&amp;V.</p>
+              </div>
+
+              <div data-lang="en">
+                <p>
+                  We may update these terms from time to time. If we make material changes, we’ll update the date at the top
+                  and (where practical) notify you in the App.
+                </p>
+                <p>Continued use after changes means you accept the updated terms.</p>
+              </div>
+            </details>
+          </section>
+
+          <!-- 11) Contact -->
+          <section id="contact">
+            <details open>
+              <summary data-lang="af">11) Kontakbesonderhede</summary>
+              <summary data-lang="en">11) Contact details</summary>
+
+              <div data-lang="af">
+                <p>
+                  As jy vrae het oor hierdie B&amp;V of die App, kontak ons:
+                </p>
+                <ul>
+                  <li><strong>Regsentiteit:</strong> [YOUR LEGAL NAME / COMPANY]</li>
+                  <li><strong>E-pos:</strong> <a href="mailto:[YOUR SUPPORT EMAIL]">[YOUR SUPPORT EMAIL]</a></li>
+                  <li><strong>Web:</strong> <a href="[YOUR WEBSITE]" rel="noopener">[YOUR WEBSITE]</a></li>
+                </ul>
+              </div>
+
+              <div data-lang="en">
+                <p>
+                  If you have questions about these terms or the App, contact us:
+                </p>
+                <ul>
+                  <li><strong>Legal entity:</strong> [YOUR LEGAL NAME / COMPANY]</li>
+                  <li><strong>Email:</strong> <a href="mailto:[YOUR SUPPORT EMAIL]">[YOUR SUPPORT EMAIL]</a></li>
+                  <li><strong>Web:</strong> <a href="[YOUR WEBSITE]" rel="noopener">[YOUR WEBSITE]</a></li>
+                </ul>
+              </div>
+            </details>
+          </section>
+
+          <div class="hr"></div>
+
+          <p class="muted" data-lang="af">
+            <strong>Laaste nota:</strong> Indien jy ’n <em>Privaatheidsbeleid</em> ook nodig het, sê net—dan bou ek vir jou ’n
+            aparte, App Store-vriendelike privaatheidsbladsy in dieselfde styl.
+          </p>
+          <p class="muted" data-lang="en">
+            <strong>Final note:</strong> If you also need a <em>Privacy Policy</em>, tell me—I'll generate a separate App Store-friendly page in the same style.
+          </p>
+        </div>
+      </main>
+    </section>
+
+    <footer>
+      <span data-lang="af">© <span id="year"></span> Geskroef • Alle regte voorbehou.</span>
+      <span data-lang="en">© <span id="year2"></span> Geskroef • All rights reserved.</span>
+    </footer>
+  </div>
+
+  <script>
+    // Small helpers for a smooth app-like feel
+    function setLang(lang){
+      document.body.classList.remove('lang-af','lang-en');
+      document.body.classList.add('lang-' + lang);
+      localStorage.setItem('geskroef_lang', lang);
+    }
+    (function initLang(){
+      const saved = localStorage.getItem('geskroef_lang');
+      if(saved === 'en' || saved === 'af') setLang(saved);
+    })();
+
+    function jump(e,id){
+      e.preventDefault();
+      scrollToId(id);
+      return false;
+    }
+    function scrollToId(id){
+      const el = document.getElementById(id);
+      if(!el) return;
+      el.scrollIntoView({behavior:'smooth', block:'start'});
+      // open the details if present
+      const det = el.querySelector('details');
+      if(det) det.open = true;
+    }
+
+    // Auto year
+    const y = new Date().getFullYear();
+    document.getElementById('year').textContent = y;
+    document.getElementById('year2').textContent = y;
+  </script>
+</body>
+</html>
